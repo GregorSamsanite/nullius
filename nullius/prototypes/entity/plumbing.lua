@@ -3437,6 +3437,7 @@ data:extend({
     impact_category = data.raw["pump"]["pump"].impact_category,
     open_sound = data.raw["pump"]["pump"].open_sound,
     close_sound = data.raw["pump"]["pump"].close_sound,
+    fluid_wagon_tank_valve_max_distance = 3.87,
     circuit_connector = circuit_connector_definitions["pump"],
     circuit_wire_max_distance = data.raw["pump"]["pump"].circuit_wire_max_distance,
 
@@ -3562,6 +3563,7 @@ data:extend({
     impact_category = data.raw["pump"]["pump"].impact_category,
     open_sound = data.raw["pump"]["pump"].open_sound,
     close_sound = data.raw["pump"]["pump"].close_sound,
+    fluid_wagon_tank_valve_max_distance = 3.87,
     circuit_connector = circuit_connector_definitions["pump"],
     circuit_wire_max_distance = data.raw["pump"]["pump"].circuit_wire_max_distance,
 
