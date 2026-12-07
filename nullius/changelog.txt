@@ -1,3 +1,7 @@
+Version: 2.1.4
+Date: ...
+  Bugfixes:
+    - Fixed compatibility with Recursive Blueprints+, dropped compatibility with Recursive Blueprints
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.3
 Date: 28.10.2026

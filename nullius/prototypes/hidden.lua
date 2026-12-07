@@ -248,10 +248,6 @@ data.raw.item["iron-ore"].hidden = false
 data.raw.item["copper-ore"].hidden = false
 data.raw.item["uranium-ore"].hidden = false
 
-if (mods["rec-blue-plus"] or mods["recursive-blueprints"]) then
-  data.raw.item["construction-robot"].hidden = false
-end
-
 data.raw["active-defense-equipment"]["personal-laser-defense-equipment"].attack_parameters =
      data.raw["active-defense-equipment"]["discharge-defense-equipment"].attack_parameters
 

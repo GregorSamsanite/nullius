@@ -1973,17 +1973,15 @@ if (mods["SpidertronPatrols"] and settings.startup["sp-enable-spiderling"].value
 end
 
 
-if (mods["rec-blue-plus"] or mods["recursive-blueprints"]) then
+if mods["rec-blue-plus"] then
   table.insert(data.raw["technology"]["nullius-construction-robot-1"].effects,
       {type = "unlock-recipe", recipe = "nullius-blueprint-deployer"})
   table.insert(data.raw["technology"]["nullius-sensors-2"].effects,
       {type = "unlock-recipe", recipe = "nullius-recursive-blueprints-scanner"})
-  data.raw.item["blueprint-deployer"].subgroup = "hangar-2"
-  data.raw.item["blueprint-deployer"].order = "nullius-t"
+  data.raw.item["blueprint-deployer2"].subgroup = "hangar-2"
+  data.raw.item["blueprint-deployer2"].order = "nullius-t"
   data.raw.item["recursive-blueprints-scanner"].subgroup = "miner"
   data.raw.item["recursive-blueprints-scanner"].order = "nullius-s"
-  data.raw.item["construction-robot"].subgroup = "robot"
-  data.raw.item["construction-robot"].order = "nullius-r"
 end
 
 
