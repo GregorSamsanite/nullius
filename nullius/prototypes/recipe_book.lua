@@ -120,7 +120,7 @@ group_with(data.raw.item["railway-motor-car-nuclear"], data.raw.recipe["nullius-
 group_with(data.raw["repair-tool"]["repair-pack"], data.raw.recipe["nullius-repair-pack"])
 group_with(data.raw.item["rocket-booster"], data.raw.recipe["nullius-companion-fuel"])
 group_with(data.raw.item["logistic-chest-botUpgrader"], data.raw.recipe["nullius-bot-upgrade-chest"])
-group_with(data.raw.item["blueprint-deployer"], data.raw.recipe["nullius-blueprint-deployer"])
+group_with(data.raw.item["blueprint-deployer2"], data.raw.recipe["nullius-blueprint-deployer"])
 group_with(data.raw.item["companion-shield-equipment"], data.raw.recipe["nullius-companion-shield-equipment"])
 group_with(data.raw.item["companion-defense-equipment"], data.raw.recipe["nullius-companion-defense-equipment"])
 group_with(data.raw.item["companion-roboport-equipment"], data.raw.recipe["nullius-companion-roboport-equipment"])

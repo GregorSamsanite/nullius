@@ -3980,7 +3980,7 @@ data:extend({
 end
 
 
-if (mods["rec-blue-plus"] or mods["recursive-blueprints"]) then
+if mods["rec-blue-plus"] then
   data:extend({
     {
       type = "recipe",
@@ -3996,8 +3996,8 @@ if (mods["rec-blue-plus"] or mods["recursive-blueprints"]) then
         {type = "item", name = "decider-combinator", amount = 6}
       },
       results = {
-			{type = "item", name = "blueprint-deployer", amount = 1}
-		}
+         {type = "item", name = "blueprint-deployer2", amount = 1}
+      }
     },
     {
       type = "recipe",
@@ -4009,12 +4009,12 @@ if (mods["rec-blue-plus"] or mods["recursive-blueprints"]) then
       energy_required = 20,
       ingredients = {
         {type = "item", name = "radar", amount = 1},
-		    {type = "item", name = "nullius-small-miner-2", amount = 1},
+        {type = "item", name = "nullius-small-miner-2", amount = 1},
         {type = "item", name = "nullius-sensor-1", amount = 4}
       },
       results = {
-			{type = "item", name = "recursive-blueprints-scanner", amount = 1}
-		}
+        {type = "item", name = "recursive-blueprints-scanner", amount = 1}
+      }
     }
   })
 end

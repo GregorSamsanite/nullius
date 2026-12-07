@@ -256,8 +256,8 @@ if mods["RenaiTransportation"] then
     end
     end
 end
-if (mods["rec-blue-plus"] or mods["recursive-blueprints"]) then
-    clutterpedia["nullius-blueprint-deployer"] =                {name = "blueprint-deployer",               tech = "nullius-construction-robot-1"}
+if mods["rec-blue-plus"] then
+    clutterpedia["nullius-blueprint-deployer"] =                {name = "blueprint-deployer2",              tech = "nullius-construction-robot-1"}
     clutterpedia["nullius-recursive-blueprints-scanner"] =      {name = "recursive-blueprints-scanner",     tech = "nullius-sensors-2"}
 end
 if mods["ch-concentrated-solar"] then
